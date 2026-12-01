@@ -1,27 +1,27 @@
 class Acatail < Formula
   desc "Terminal log viewer for Azure Container Apps and Jobs"
   homepage "https://github.com/nitaking/acatail"
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nitaking/acatail/releases/download/v0.3.1/acatail_darwin_arm64.tar.gz"
-      sha256 "549b0f7efbef4c7e389be3fc45907b8d7c1c4c7ebad811da1ec2b829278cecf0"
+      url "https://github.com/nitaking/acatail/releases/download/v0.4.0/acatail_darwin_arm64.tar.gz"
+      sha256 "d520e6e1c58597aa9dae28f71c7809aec7f150c47f7341cd0c678e9bbc6668ab"
     end
     on_intel do
-      url "https://github.com/nitaking/acatail/releases/download/v0.3.1/acatail_darwin_amd64.tar.gz"
-      sha256 "51baaf80d9d1408876fd60b318dda282d4aa9de38fbb23655d4cc8dd95db1b25"
+      url "https://github.com/nitaking/acatail/releases/download/v0.4.0/acatail_darwin_amd64.tar.gz"
+      sha256 "0569992e299360679f67822e74e9e2aa46b6def0c943762351e8f797a2efcb25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nitaking/acatail/releases/download/v0.3.1/acatail_linux_arm64.tar.gz"
-      sha256 "5d8e4b05391eacb8b824fe9d4e873c759d671a26df6b967d07e447cecb22e5a3"
+      url "https://github.com/nitaking/acatail/releases/download/v0.4.0/acatail_linux_arm64.tar.gz"
+      sha256 "f4e84f58a8c78bf71d0d8ac6a8e9d0622d7ad247df9d4a0cc4c3ce30df54ca20"
     end
     on_intel do
-      url "https://github.com/nitaking/acatail/releases/download/v0.3.1/acatail_linux_amd64.tar.gz"
-      sha256 "efc102fcf1d4e748bb661e6f63466221a42a05a37893a0f0503d4bba7c31efc8"
+      url "https://github.com/nitaking/acatail/releases/download/v0.4.0/acatail_linux_amd64.tar.gz"
+      sha256 "c46e76e199b27a6d2b9a5e5c23fa39c7850b501a0d9a84b4dde5b6199b65938e"
     end
   end
 
