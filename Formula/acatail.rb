@@ -1,35 +1,37 @@
 class Acatail < Formula
   desc "Terminal log viewer for Azure Container Apps, Jobs, and App Service"
   homepage "https://github.com/nitaking/azlogtail"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_darwin_arm64.tar.gz"
-      sha256 "54793d9447fa4886866cd4db9eafcc3966fcc36bd08257f70a0f002fc1d8d7a9"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_darwin_arm64.tar.gz"
+      sha256 "acc4efdf646637d243613077f37afa2f9d1aaa022fbda9749107067f7f3212c5"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_darwin_amd64.tar.gz"
-      sha256 "0773c694c6fcad8fec0f32e4a3b6479da8bc9f11cd784b0ed1e8a8957c177d59"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_darwin_amd64.tar.gz"
+      sha256 "9b41077f9cec30a1b1ac9355b85ab84518aaf46c488217dcd24a89bcf26b9218"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_linux_arm64.tar.gz"
-      sha256 "6b53811f00daf32c0a1c7e7cf004170b47f7cbbc02f0b1c83a38adadbf9698c1"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_linux_arm64.tar.gz"
+      sha256 "f0d44f27f6f5e6ef086139af048a1bbb8377133f23d2abef0480061d199a0ad2"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_linux_amd64.tar.gz"
-      sha256 "7ad704054f0370aa8c1dc1132cd91fe9a16998554a27738af2b7d84009608e7c"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_linux_amd64.tar.gz"
+      sha256 "1a179d7110c1d7dbd6b4bcefac8516ed4799fe625501482a347067b18ac9ec23"
     end
   end
 
   def install
     bin.install "acatail"
+
   end
 
   test do
-    assert_equal "acatail v0.8.0", shell_output("#{bin}/acatail --version").strip
+    assert_equal "acatail v0.9.0", shell_output("#{bin}/acatail --version").strip
+
   end
 end
