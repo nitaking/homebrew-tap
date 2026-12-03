@@ -1,6 +1,6 @@
 class Azlogtail < Formula
   desc "Terminal log viewer for Azure Container Apps, Jobs, and App Service"
-  homepage "https://github.com/nitaking/acatail"
+  homepage "https://github.com/nitaking/azlogtail"
   version "0.7.0"
 
   on_macos do
