@@ -1,27 +1,27 @@
 class Acatail < Formula
   desc "Terminal log viewer for Azure Container Apps, Jobs, and App Service"
   homepage "https://github.com/nitaking/azlogtail"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.7.0/acatail_darwin_arm64.tar.gz"
-      sha256 "c8e91efcf7533c612fe41f2aad7dc301395a564df205f4a82b8112d438c83a27"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_darwin_arm64.tar.gz"
+      sha256 "54793d9447fa4886866cd4db9eafcc3966fcc36bd08257f70a0f002fc1d8d7a9"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.7.0/acatail_darwin_amd64.tar.gz"
-      sha256 "829367f59f5b54f0fed6802483c05bb355ff45ad184426918ef50426f499fdbe"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_darwin_amd64.tar.gz"
+      sha256 "0773c694c6fcad8fec0f32e4a3b6479da8bc9f11cd784b0ed1e8a8957c177d59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.7.0/acatail_linux_arm64.tar.gz"
-      sha256 "9f99bbc956677de55fdc9ccb9af831ac323e3b75be947285d25bdabcc461c6de"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_linux_arm64.tar.gz"
+      sha256 "6b53811f00daf32c0a1c7e7cf004170b47f7cbbc02f0b1c83a38adadbf9698c1"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.7.0/acatail_linux_amd64.tar.gz"
-      sha256 "485398fc3f6b53db09190d3173cba5977de7c8cb7ce14ee1ab5b0941f257b291"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.8.0/acatail_linux_amd64.tar.gz"
+      sha256 "7ad704054f0370aa8c1dc1132cd91fe9a16998554a27738af2b7d84009608e7c"
     end
   end
 
@@ -30,6 +30,6 @@ class Acatail < Formula
   end
 
   test do
-    assert_equal "acatail v0.7.0", shell_output("#{bin}/acatail --version").strip
+    assert_equal "acatail v0.8.0", shell_output("#{bin}/acatail --version").strip
   end
 end
