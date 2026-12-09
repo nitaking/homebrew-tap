@@ -1,27 +1,27 @@
 class Acatail < Formula
   desc "Terminal log viewer for Azure Container Apps, Jobs, and App Service"
   homepage "https://github.com/nitaking/azlogtail"
-  version "0.9.0"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_darwin_arm64.tar.gz"
-      sha256 "acc4efdf646637d243613077f37afa2f9d1aaa022fbda9749107067f7f3212c5"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_darwin_arm64.tar.gz"
+      sha256 "9a600b80b79b2aad9ed7d17d1498dfbbc04f1224914848ccb78a52f37f4df426"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_darwin_amd64.tar.gz"
-      sha256 "9b41077f9cec30a1b1ac9355b85ab84518aaf46c488217dcd24a89bcf26b9218"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_darwin_amd64.tar.gz"
+      sha256 "a9ccae5a7d7cf7c7900e0365a59346c8f65ef74a6b0183ff5e625d392b8a9fe9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_linux_arm64.tar.gz"
-      sha256 "f0d44f27f6f5e6ef086139af048a1bbb8377133f23d2abef0480061d199a0ad2"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_linux_arm64.tar.gz"
+      sha256 "df3f70119358d748c5b687cc52ad2c6f7cbe3cdf08a28a435924e0ef7012a29b"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.9.0/acatail_linux_amd64.tar.gz"
-      sha256 "1a179d7110c1d7dbd6b4bcefac8516ed4799fe625501482a347067b18ac9ec23"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_linux_amd64.tar.gz"
+      sha256 "371971b814b1d78aa7f68e560485eae7a3b18e67c40e4346e094eb83a07afc2a"
     end
   end
 
@@ -31,7 +31,7 @@ class Acatail < Formula
   end
 
   test do
-    assert_equal "acatail v0.9.0", shell_output("#{bin}/acatail --version").strip
+    assert_equal "acatail v0.10.0", shell_output("#{bin}/acatail --version").strip
 
   end
 end
