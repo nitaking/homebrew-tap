@@ -1,27 +1,27 @@
 class Acatail < Formula
   desc "Terminal log viewer for Azure Container Apps, Jobs, and App Service"
   homepage "https://github.com/nitaking/azlogtail"
-  version "0.10.0"
+  version "0.10.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_darwin_arm64.tar.gz"
-      sha256 "9a600b80b79b2aad9ed7d17d1498dfbbc04f1224914848ccb78a52f37f4df426"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.1/acatail_darwin_arm64.tar.gz"
+      sha256 "4a08e7524ac503999b5b15aedfe7095ab5079252ef963bb2d6dd8c124e5a6702"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_darwin_amd64.tar.gz"
-      sha256 "a9ccae5a7d7cf7c7900e0365a59346c8f65ef74a6b0183ff5e625d392b8a9fe9"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.1/acatail_darwin_amd64.tar.gz"
+      sha256 "a12acc7066bf3a36f5e0936e55ac17c4665aa3d4f3976be880065ebbd80033c1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_linux_arm64.tar.gz"
-      sha256 "df3f70119358d748c5b687cc52ad2c6f7cbe3cdf08a28a435924e0ef7012a29b"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.1/acatail_linux_arm64.tar.gz"
+      sha256 "648bcd3ea65ff9eddf1f9079492f8421fc3c8d430fbb3f7b883da2aa46136ac4"
     end
     on_intel do
-      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.0/acatail_linux_amd64.tar.gz"
-      sha256 "371971b814b1d78aa7f68e560485eae7a3b18e67c40e4346e094eb83a07afc2a"
+      url "https://github.com/nitaking/azlogtail/releases/download/v0.10.1/acatail_linux_amd64.tar.gz"
+      sha256 "741b81b670e2644dcc8f6060d16b6adb95d0fee74a67b970f58682c54ed6e1fb"
     end
   end
 
@@ -31,7 +31,7 @@ class Acatail < Formula
   end
 
   test do
-    assert_equal "acatail v0.10.0", shell_output("#{bin}/acatail --version").strip
+    assert_equal "acatail v0.10.1", shell_output("#{bin}/acatail --version").strip
 
   end
 end
